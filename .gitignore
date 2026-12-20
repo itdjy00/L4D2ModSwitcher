@@ -1,0 +1,18 @@
+# ---- 用户自用数据（不要提交）----
+# 个人皮肤 mod 文件（.vpk）及运行时生成的随机池目录
+模组/
+mods/
+*.vpk
+
+# 用户配置（首次运行自动生成，含本机游戏路径）
+config.json
+
+# ---- 构建产物 ----
+target/
+dist/
+*.jar
+dependency-reduced-pom.xml
+
+# ---- IDE ----
+.idea/
+*.iml
